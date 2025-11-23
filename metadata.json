@@ -1,0 +1,7 @@
+{
+  "name": "CardioListen AI",
+  "description": "An AI-powered heart health screening tool that analyzes heart sounds recorded via your smartphone microphone.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
